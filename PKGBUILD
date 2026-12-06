@@ -5,7 +5,7 @@
 # Contributor: Özgür Sarıer <ozgursarier1011601115[at]gmail[dot]com>
 
 pkgname=viber
-pkgver=29.4.0.7
+pkgver=29.7.0.15
 pkgrel=1
 pkgdesc="Proprietary cross-platform IM and VoIP software"
 arch=('x86_64')
@@ -16,7 +16,7 @@ depends=('xcb-util-cursor' 'xcb-util-image' 'xcb-util-keysyms' 'xcb-util-renderu
 	'libva' 'libdrm' 'harfbuzz' 'pipewire-audio')
 options=('!strip')
 source=("$pkgname-$pkgver.deb::https://download.cdn.viber.com/cdn/desktop/Linux/viber.deb")
-sha256sums=('34b3c18f5d441a9813066811d037e971e1207d439c246766abd28e185a7ecd37')
+sha256sums=('74024c7f1becba6f0d838641eb94289b3cdc4e840b4cb583a6f4ec5e95825bcb')
 
 prepare() {
   cd "$srcdir"
